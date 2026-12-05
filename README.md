@@ -17,6 +17,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 ### 01 · التصميم والحركة
 | المهارة | الاستخدام | المصدر |
 |---|---|---|
+| `design-references` | مراجع تصميم مختارة: MotionSites، CTA Gallery، Footer Design، 60fps، Fontshare | تغريدة @ASEEL___AI |
 | `frontend-design` | واجهات ومواقع احترافية بعيدة عن الشكل النمطي | anthropics/skills |
 | `canvas-design` | ملصقات وتخطيطات وعناصر بصرية | anthropics/skills |
 | `algorithmic-art` | فن توليدي بالبرمجة (p5.js) | anthropics/skills |
